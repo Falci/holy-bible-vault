@@ -1,0 +1,23 @@
+node_modules
+.DS_Store
+Thumbs.db
+
+data/
+vault/**/*.md
+
+vault/.obsidian/workspace.json
+vault/.obsidian/workspace-mobile.json
+
+vault/.obsidian/cache/
+vault/.obsidian/graph.json
+
+vault/.obsidian/plugins/*/data.json
+# If you use the 'Dictionary' or 'Spellcheck' plugins:
+# *.dic
+# *.aff
+
+
+vault/.obsidian/plugins/
+
+# --- Optional: Community Themes ---
+# .obsidian/themes/

@@ -1,0 +1,14 @@
+{
+  "name": "holy-bible-wiki",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "gen:missing:ref": "node ./scripts/gen-missing-ref.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "handlebars": "^4.7.8",
+    "sqlite3": "^5.1.7"
+  }
+}
