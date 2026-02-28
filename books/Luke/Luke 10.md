@@ -1,0 +1,150 @@
+---
+type: chapter
+book: Luke 
+book_id: 42 
+chapter: 10
+verses: 42
+---
+# Luke 
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
+---
+## Chapter 10
+Now after these things, the [[people/YHVH|Lord]] also appointed seventy others, and sent them two by two ahead of him{literally, "before his face"} into every city and place, where he was about to come. ^1
+
+Then he said to them, "The harvest is indeed plentiful, but the laborers are few.  Pray therefore to the Lord of the harvest, that he may send out laborers into his harvest. ^2
+
+Go your ways.  Behold, I send you out as lambs among wolves. ^3
+
+Carry no purse, nor wallet, nor sandals.  Greet no one on the way. ^4
+
+Into whatever house you enter, first say, 'Peace be to this house.' ^5
+
+If a son of peace is there, your peace will rest on him; but if not, it will return to you. ^6
+
+Remain in that same house, eating and drinking the things they give, for the laborer is worthy of his wages. Don't go from house to house. ^7
+
+Into whatever city you enter, and they receive you, eat the things that are set before you. ^8
+
+Heal the sick who are therein, and tell them, 'The Kingdom of [[people/YHVH|God]] has come near to you.' ^9
+
+But into whatever city you enter, and they don't receive you, go out into the streets of it and say, ^10
+
+'Even the dust from your city that clings to us, we wipe off against you.  Nevertheless know this, that the Kingdom of [[people/YHVH|God]] has come near to you.' ^11
+
+I tell you, it will be more tolerable in that day for Sodom than for that city. ^12
+
+"Woe to you, Chorazin!  Woe to you, Bethsaida!  For if the mighty works had been done in Tyre and Sidon which were done in you, they would have repented long ago, sitting in sackcloth and ashes. ^13
+
+But it will be more tolerable for Tyre and Sidon in the judgment than for you. ^14
+
+You, Capernaum, who are exalted to heaven, will be brought down to Hades.{Hades is the lower realm of the dead, or Hell.} ^15
+
+Whoever listens to you listens to me, and whoever rejects you rejects me.  Whoever rejects me rejects him who sent me." ^16
+
+The seventy returned with joy, saying, "[[people/YHVH|Lord]], even the demons are subject to us in your name!" ^17
+
+He said to them, "I saw [[people/Satan|Satan]] having fallen like lightning from heaven. ^18
+
+Behold, I give you authority to tread on serpents and scorpions, and over all the power of the enemy.  Nothing will in any way hurt you. ^19
+
+Nevertheless, don't rejoice in this, that the spirits are subject to you, but rejoice that your names are written in heaven." ^20
+
+In that same hour Jesus rejoiced in the Holy Spirit, and said, "I thank you, O [[people/YHVH_2|Father]], [[people/YHVH_2|Lord of heaven and earth]], that you have hidden these things from the wise and understanding, and revealed them to little children.  Yes, Father, for so it was well-pleasing in your sight." ^21
+
+Turning to the disciples, he said, "All things have been delivered to me by my [[people/YHVH_2|Father]].  No one knows who the [[people/YHVH|Son]] is, except the Father, and who the Father is, except the Son, and he to whomever the Son desires to reveal him." ^22
+
+Turning to the disciples, he said privately, "Blessed are the eyes which see the things that you see, ^23
+
+for I tell you that many prophets and kings desired to see the things which you see, and didn't see them, and to hear the things which you hear, and didn't hear them." ^24
+
+Behold, a certain lawyer stood up and tested him, saying, "[[people/YHVH|Teacher]], what shall I do to inherit eternal life?" ^25
+
+He said to him, "What is written in the law?  How do you read it?" ^26
+
+He answered, "You shall love the Lord your God with all your heart, with all your soul, with all your strength, and with all your mind;{Deuteronomy 6:5} and your neighbor as yourself."{Leviticus 19:18} ^27
+
+He said to him, "You have answered correctly.  Do this, and you will live." ^28
+
+But he, desiring to justify himself, asked [[people/YHVH|Jesus]], "Who is my neighbor?" ^29
+
+[[people/YHVH|Jesus]] answered, "A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead. ^30
+
+By chance a certain priest was going down that way. When he saw him, he passed by on the other side. ^31
+
+In the same way a Levite also, when he came to the place, and saw him, passed by on the other side. ^32
+
+But a certain Samaritan, as he traveled, came where he was. When he saw him, he was moved with compassion, ^33
+
+came to him, and bound up his wounds, pouring on oil and wine. He set him on his own animal, and brought him to an inn, and took care of him. ^34
+
+On the next day, when he departed, he took out two denarii, and gave them to the host, and said to him, 'Take care of him. Whatever you spend beyond that, I will repay you when I return.' ^35
+
+Now which of these three do you think seemed to be a neighbor to him who fell among the robbers?" ^36
+
+He said, "He who showed mercy on him."  Then [[people/YHVH|Jesus]] said to him, "Go and do likewise." ^37
+
+It happened as they went on their way, he entered into a certain village, and a certain woman named [[people/Martha|Martha]] received him into her house. ^38
+
+She had a sister called [[people/Mary_3|Mary]], who also sat at Jesus' feet, and heard his word. ^39
+
+But [[people/Martha|Martha]] was distracted with much serving, and she came up to him, and said, "[[people/YHVH|Lord]], don't you care that my sister left me to serve alone?  Ask her therefore to help me." ^40
+
+Jesus answered her, "[[people/Martha|Martha]], Martha, you are anxious and troubled about many things, ^41
+
+but one thing is needed.  [[people/Mary_3|Mary]] has chosen the good part, which will not be taken away from her." ^42
+
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```

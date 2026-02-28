@@ -1,0 +1,108 @@
+---
+type: chapter
+book: Isaiah 
+book_id: 23 
+chapter: 9
+verses: 21
+---
+# Isaiah 
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
+---
+## Chapter 9
+But there shall be no more gloom for her who was in anguish. In the former time, he brought into contempt the land of Zebulun and the land of Naphtali; but in the latter time he has made it glorious, by the way of the sea, beyond the Jordan, Galilee of the nations. ^1
+
+The people who walked in darkness have seen a great light. Those who lived in the land of the shadow of death, on them the light has shined. ^2
+
+You have multiplied the nation.  You have increased their joy. They rejoice before you according to the joy in harvest, as men rejoice when they divide the spoil. ^3
+
+For the yoke of his burden, and the staff of his shoulder, the rod of his oppressor, you have broken as in the day of Midian. ^4
+
+For all the armor of the armed man in the noisy battle, and the garments rolled in blood, will be for burning, fuel for the fire. ^5
+
+For to us a child is born.  To us a son is given; and the government will be on his shoulders.  His name will be called Wonderful, Counselor, [[people/YHVH|Mighty God]], Everlasting Father, [[people/YHVH|Prince of Peace]]. ^6
+
+Of the increase of his government and of peace there shall be no end, on the throne of [[people/David|David]], and on his kingdom, to establish it, and to uphold it with justice and with righteousness from that time on, even forever. The zeal of Yahweh of Armies will perform this. ^7
+
+The [[people/YHVH|Lord]] sent a word into Jacob, and it falls on Israel. ^8
+
+All the people will know, including Ephraim and the inhabitants of Samaria, who say in pride and in arrogance of heart, ^9
+
+"The bricks have fallen, but we will build with hewn stone. The sycamore fig trees have been cut down, but we will put cedars in their place." ^10
+
+Therefore Yahweh will set up on high against him the adversaries of [[people/Rezin|Rezin]], and will stir up his enemies, ^11
+
+The Syrians in front, and the Philistines behind; and they will devour Israel with open mouth.  For all this, his anger is not turned away, but his hand is stretched out still. ^12
+
+Yet the people have not turned to him who struck them, neither have they sought Yahweh of Armies. ^13
+
+Therefore Yahweh will cut off from Israel head and tail, palm branch and reed, in one day. ^14
+
+The elder and the honorable man is the head, and the prophet who teaches lies is the tail. ^15
+
+For those who lead this people lead them astray; and those who are led by them are destroyed. ^16
+
+Therefore the [[people/YHVH|Lord]] will not rejoice over their young men, neither will he have compassion on their fatherless and widows; for everyone is profane and an evil-doer, and every mouth speaks folly.  For all this his anger is not turned away, but his hand is stretched out still. ^17
+
+For wickedness burns like a fire.  It devours the briers and thorns; yes, it kindles in the thickets of the forest, and they roll upward in a column of smoke. ^18
+
+Through the wrath of Yahweh of Armies, the land is burnt up; and the people are the fuel for the fire. No one spares his brother. ^19
+
+One will devour on the right hand, and be hungry; and he will eat on the left hand, and they will not be satisfied. Everyone will eat the flesh of his own arm: ^20
+
+Manasseh, Ephraim; and Ephraim, Manasseh; and they together shall be against Judah.  For all this his anger is not turned away, but his hand is stretched out still. ^21
+
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```

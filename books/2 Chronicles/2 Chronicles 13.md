@@ -1,0 +1,110 @@
+---
+type: chapter
+book: 2 Chronicles 
+book_id: 14 
+chapter: 13
+verses: 22
+---
+# 2 Chronicles 
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
+---
+## Chapter 13
+In the eighteenth year of king Jeroboam began [[people/Abijam|Abijah]] to reign over Judah. ^1
+
+Three years reigned he in Jerusalem:  and his mother's name was [[people/Maacah_3|Micaiah]] the daughter of [[people/Abishalom|Uriel]] of Gibeah. There was war between [[people/Abijam|Abijah]] and [[people/Jeroboam|Jeroboam]]. ^2
+
+[[people/Abijam|Abijah]] joined battle with an army of valiant men of war, even four hundred thousand chosen men:  and [[people/Jeroboam|Jeroboam]] set the battle in array against him with eight hundred thousand chosen men, who were mighty men of valor. ^3
+
+[[people/Abijam|Abijah]] stood up on Mount Zemaraim, which is in the hill country of Ephraim, and said, Hear me, [[people/Jeroboam|Jeroboam]] and all Israel: ^4
+
+Ought you not to know that Yahweh, the God of Israel, gave the kingdom over Israel to [[people/David|David]] forever, even to him and to his sons by a covenant of salt? ^5
+
+Yet [[people/Jeroboam|Jeroboam]] the son of [[people/Nebat|Nebat]], the servant of [[people/Solomon|Solomon]] the son of [[people/David|David]], rose up, and rebelled against his lord. ^6
+
+There were gathered to him worthless men, base fellows, who strengthened themselves against [[people/Rehoboam|Rehoboam]] the son of [[people/Solomon|Solomon]], when Rehoboam was young and tender-hearted, and could not withstand them. ^7
+
+Now you think to withstand the kingdom of Yahweh in the hand of the sons of [[people/David|David]]; and you are a great multitude, and there are with you the golden calves which [[people/Jeroboam|Jeroboam]] made you for gods. ^8
+
+Haven't you driven out the priests of Yahweh, the sons of [[people/Aaron|Aaron]], and the Levites, and made you priests after the manner of the peoples of [other] lands? so that whoever comes to consecrate himself with a young bull and seven rams, the same may be a priest of [those who are] no gods. ^9
+
+But as for us, Yahweh is our [[people/YHVH|God]], and we have not forsaken him; and [we have] priests ministering to Yahweh, the sons of [[people/Aaron|Aaron]], and the Levites in their work: ^10
+
+and they burn to Yahweh every morning and every evening burnt offerings and sweet incense:  the show bread also [set they] in order on the pure table; and the lampstand of gold with the lamps of it, to burn every evening:  for we keep the charge of Yahweh our God; but you have forsaken him. ^11
+
+Behold, [[people/YHVH|God]] is with us at our head, and his priests with the trumpets of alarm to sound an alarm against you. Children of [[people/Jacob|Israel]], don't you fight against Yahweh, the God of your fathers; for you shall not prosper. ^12
+
+But [[people/Jeroboam|Jeroboam]] caused an ambush to come about behind them: so they were before Judah, and the ambush was behind them. ^13
+
+When Judah looked back, behold, the battle was before and behind them; and they cried to Yahweh, and the priests sounded with the trumpets. ^14
+
+Then the men of Judah gave a shout:  and as the men of Judah shouted, it happened, that [[people/YHVH|God]] struck [[people/Jeroboam|Jeroboam]] and all Israel before [[people/Abijam|Abijah]] and Judah. ^15
+
+The children of Israel fled before Judah; and [[people/YHVH|God]] delivered them into their hand. ^16
+
+[[people/Abijam|Abijah]] and his people killed them with a great slaughter: so there fell down slain of Israel five hundred thousand chosen men. ^17
+
+Thus the children of [[people/Jacob|Israel]] were brought under at that time, and the children of [[people/Judah|Judah]] prevailed, because they relied on Yahweh, the God of their fathers. ^18
+
+[[people/Abijam|Abijah]] pursued after [[people/Jeroboam|Jeroboam]], and took cities from him, Bethel with the towns of it, and Jeshanah with the towns of it, and Ephron with the towns of it. ^19
+
+Neither did [[people/Jeroboam|Jeroboam]] recover strength again in the days of [[people/Abijam|Abijah]]: and Yahweh struck him, and he died. ^20
+
+But [[people/Abijam|Abijah]] grew mighty, and took to himself fourteen wives, and became the father of twenty-two sons, and sixteen daughters. ^21
+
+The rest of the acts of [[people/Abijam|Abijah]], and his ways, and his sayings, are written in the commentary of the prophet [[people/Iddo_4|Iddo]]. ^22
+
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```

@@ -1,0 +1,146 @@
+---
+type: chapter
+book: Psalms 
+book_id: 19 
+chapter: 37
+verses: 40
+---
+# Psalms 
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
+---
+## Chapter 37
+<<By David.>> Don't fret because of evil-doers, neither be envious against those who work unrighteousness. ^1
+
+For they shall soon be cut down like the grass, and wither like the green herb. ^2
+
+Trust in Yahweh, and do good.  Dwell in the land, and enjoy safe pasture. ^3
+
+Also delight yourself in Yahweh, and he will give you the desires of your heart. ^4
+
+Commit your way to Yahweh.  Trust also in him, and he will do this: ^5
+
+he will make your righteousness go forth as the light, and your justice as the noon day sun. ^6
+
+Rest in Yahweh, and wait patiently for him.  Don't fret because of him who prospers in his way, because of the man who makes wicked plots happen. ^7
+
+Cease from anger, and forsake wrath.  Don't fret, it leads only to evildoing. ^8
+
+For evildoers shall be cut off, but those who wait for Yahweh shall inherit the land. ^9
+
+For yet a little while, and the wicked will be no more. Yes, though you look for his place, he isn't there. ^10
+
+But the humble shall inherit the land, and shall delight themselves in the abundance of peace. ^11
+
+The wicked plots against the just, and gnashes at him with his teeth. ^12
+
+The [[people/YHVH|Lord]] will laugh at him, for he sees that his day is coming. ^13
+
+The wicked have drawn out the sword, and have bent their bow, to cast down the poor and needy, to kill those who are upright in the way. ^14
+
+Their sword shall enter into their own heart.  Their bows shall be broken. ^15
+
+Better is a little that the righteous has, than the abundance of many wicked. ^16
+
+For the arms of the wicked shall be broken, but Yahweh upholds the righteous. ^17
+
+Yahweh knows the days of the perfect.  Their inheritance shall be forever. ^18
+
+They shall not be disappointed in the time of evil. In the days of famine they shall be satisfied. ^19
+
+But the wicked shall perish.  The enemies of Yahweh shall be like the beauty of the fields.  They will vanish-- vanish like smoke. ^20
+
+The wicked borrow, and don't pay back, but the righteous give generously. ^21
+
+For such as are blessed by him shall inherit the land. Those who are cursed by him shall be cut off. ^22
+
+A man's goings are established by Yahweh.  He delights in his way. ^23
+
+Though he stumble, he shall not fall, for Yahweh holds him up with his hand. ^24
+
+I have been young, and now am old, yet I have not seen the righteous forsaken, nor his children begging for bread. ^25
+
+All day long he deals graciously, and lends.  His seed is blessed. ^26
+
+Depart from evil, and do good.  Live securely forever. ^27
+
+For Yahweh loves justice, and doesn't forsake his saints. They are preserved forever, but the children of the wicked shall be cut off. ^28
+
+The righteous shall inherit the land, and live in it forever. ^29
+
+The mouth of the righteous talks of wisdom. His tongue speaks justice. ^30
+
+The law of his [[people/YHVH|God]] is in his heart.  None of his steps shall slide. ^31
+
+The wicked watches the righteous, and seeks to kill him. ^32
+
+Yahweh will not leave him in his hand, nor condemn him when he is judged. ^33
+
+Wait for Yahweh, and keep his way, and he will exalt you to inherit the land.  When the wicked are cut off, you shall see it. ^34
+
+I have seen the wicked in great power, spreading himself like a green tree in its native soil. ^35
+
+But he passed away, and behold, he was not.  Yes, I sought him, but he could not be found. ^36
+
+Mark the perfect man, and see the upright, for there is a future for the man of peace. ^37
+
+As for transgressors, they shall be destroyed together. The future of the wicked shall be cut off. ^38
+
+But the salvation of the righteous is from Yahweh. He is their stronghold in the time of trouble. ^39
+
+Yahweh helps them, and rescues them.  He rescues them from the wicked, and saves them, Because they have taken refuge in him. ^40
+
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```

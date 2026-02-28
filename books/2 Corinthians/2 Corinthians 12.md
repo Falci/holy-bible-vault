@@ -1,0 +1,108 @@
+---
+type: chapter
+book: 2 Corinthians 
+book_id: 47 
+chapter: 12
+verses: 21
+---
+# 2 Corinthians 
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
+---
+## Chapter 12
+It is doubtless not profitable for me to boast. For I will come to visions and revelations of the [[people/YHVH|Lord]]. ^1
+
+I know a man in [[people/YHVH|Christ]], fourteen years ago (whether in the body, I don't know, or whether out of the body, I don't know; [[people/YHVH|God]] knows), such a one caught up into the third heaven. ^2
+
+I know such a man (whether in the body, or outside of the body, I don't know; [[people/YHVH|God]] knows), ^3
+
+how he was caught up into Paradise, and heard unspeakable words, which it is not lawful for a man to utter. ^4
+
+On behalf of such a one I will boast, but on my own behalf I will not boast, except in my weaknesses. ^5
+
+For if I would desire to boast, I will not be foolish; for I will speak the truth.  But I refrain, so that no man may think more of me than that which he sees in me, or hears from me. ^6
+
+By reason of the exceeding greatness of the revelations, that I should not be exalted excessively, there was given to me a thorn in the flesh, a messenger of [[people/Satan|Satan]] to torment me, that I should not be exalted excessively. ^7
+
+Concerning this thing, I begged the [[people/YHVH|Lord]] three times that it might depart from me. ^8
+
+He has said to me, "My grace is sufficient for you, for my power is made perfect in weakness."  Most gladly therefore I will rather glory in my weaknesses, that the power of [[people/YHVH|Christ]] may rest on me. ^9
+
+Therefore I take pleasure in weaknesses, in injuries, in necessities, in persecutions, in distresses, for [[people/YHVH|Christ]]'s sake. For when I am weak, then am I strong. ^10
+
+I have become foolish in boasting.  You compelled me, for I ought to have been commended by you, for in nothing was I inferior to the very best apostles, though I am nothing. ^11
+
+Truly the signs of an apostle were worked among you in all patience, in signs and wonders and mighty works. ^12
+
+For what is there in which you were made inferior to the rest of the assemblies, unless it is that I myself was not a burden to you? Forgive me this wrong. ^13
+
+Behold, this is the third time I am ready to come to you, and I will not be a burden to you; for I seek not your possessions, but you.  For the children ought not to save up for the parents, but the parents for the children. ^14
+
+I will most gladly spend and be spent for your souls. If I love you more abundantly, am I loved the less? ^15
+
+But be it so, I did not myself burden you.  But, being crafty, I caught you with deception. ^16
+
+Did I take advantage of you by anyone of them whom I have sent to you? ^17
+
+I exhorted [[people/Titus|Titus]], and I sent the brother with him.  Did Titus take any advantage of you?  Didn't we walk in the same spirit? Didn't we walk in the same steps? ^18
+
+Again, do you think that we are excusing ourselves to you? In the sight of [[people/YHVH|God]] we speak in [[people/YHVH|Christ]].  But all things, beloved, are for your edifying. ^19
+
+For I am afraid that by any means, when I come, I might find you not the way I want to, and that I might be found by you as you don't desire; that by any means there would be strife, jealousy, outbursts of anger, factions, slander, whisperings, proud thoughts, riots; ^20
+
+that again when I come my [[people/YHVH|God]] would humble me before you, and I would mourn for many of those who have sinned before now, and not repented of the uncleanness and sexual immorality and lustfulness which they committed. ^21
+
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```

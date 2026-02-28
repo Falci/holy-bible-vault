@@ -1,0 +1,98 @@
+---
+type: chapter
+book: 2 Corinthians 
+book_id: 47 
+chapter: 7
+verses: 16
+---
+# 2 Corinthians 
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
+---
+## Chapter 7
+Having therefore these promises, beloved, let us cleanse ourselves from all defilement of flesh and spirit, perfecting holiness in the fear of [[people/YHVH|God]]. ^1
+
+Open your hearts to us.  We wronged no one.  We corrupted no one. We took advantage of no one. ^2
+
+I say this not to condemn you, for I have said before, that you are in our hearts to die together and live together. ^3
+
+Great is my boldness of speech toward you.  Great is my boasting on your behalf.  I am filled with comfort. I overflow with joy in all our affliction. ^4
+
+For even when we had come into Macedonia, our flesh had no relief, but we were afflicted on every side.  Fightings were outside. Fear was inside. ^5
+
+Nevertheless, he who comforts the lowly, [[people/YHVH|God]], comforted us by the coming of [[people/Titus|Titus]]; ^6
+
+and not by his coming only, but also by the comfort with which he was comforted in you, while he told us of your longing, your mourning, and your zeal for me; so that I rejoiced still more. ^7
+
+For though I made you sorry with my letter, I do not regret it, though I did regret it.  For I see that my letter made you sorry, though just for a while. ^8
+
+I now rejoice, not that you were made sorry, but that you were made sorry to repentance.  For you were made sorry in a godly way, that you might suffer loss by us in nothing. ^9
+
+For godly sorrow works repentance to salvation, which brings no regret.  But the sorrow of the world works death. ^10
+
+For behold, this same thing, that you were made sorry in a godly way, what earnest care it worked in you. Yes, what defense, indignation, fear, longing, zeal, and vengeance! In everything you demonstrated yourselves to be pure in the matter. ^11
+
+So although I wrote to you, I wrote not for his cause that did the wrong, nor for his cause that suffered the wrong, but that your earnest care for us might be revealed in you in the sight of [[people/YHVH|God]]. ^12
+
+Therefore we have been comforted.  In our comfort we rejoiced the more exceedingly for the joy of [[people/Titus|Titus]], because his spirit has been refreshed by you all. ^13
+
+For if in anything I have boasted to him on your behalf, I was not disappointed.  But as we spoke all things to you in truth, so our glorying also which I made before [[people/Titus|Titus]] was found to be truth. ^14
+
+His affection is more abundantly toward you, while he remembers all of your obedience, how with fear and trembling you received him. ^15
+
+I rejoice that in everything I am of good courage concerning you. ^16
+
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```

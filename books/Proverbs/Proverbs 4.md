@@ -1,0 +1,120 @@
+---
+type: chapter
+book: Proverbs 
+book_id: 20 
+chapter: 4
+verses: 27
+---
+# Proverbs 
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
+---
+## Chapter 4
+Listen, sons, to a father's instruction.  Pay attention and know understanding; ^1
+
+for I give you sound learning.  Don't forsake my law. ^2
+
+For I was a son to my father, tender and an only child in the sight of my mother. ^3
+
+He taught me, and said to me:  "Let your heart retain my words. Keep my commandments, and live. ^4
+
+Get wisdom.  Get understanding.  Don't forget, neither swerve from the words of my mouth. ^5
+
+Don't forsake her, and she will preserve you.  Love her, and she will keep you. ^6
+
+Wisdom is supreme.  Get wisdom.  Yes, though it costs all your possessions, get understanding. ^7
+
+Esteem her, and she will exalt you.  She will bring you to honor, when you embrace her. ^8
+
+She will give to your head a garland of grace.  She will deliver a crown of splendor to you." ^9
+
+Listen, my son, and receive my sayings.  The years of your life will be many. ^10
+
+I have taught you in the way of wisdom.  I have led you in straight paths. ^11
+
+When you go, your steps will not be hampered.  When you run, you will not stumble. ^12
+
+Take firm hold of instruction.  Don't let her go. Keep her, for she is your life. ^13
+
+Don't enter into the path of the wicked.  Don't walk in the way of evil men. ^14
+
+Avoid it, and don't pass by it.  Turn from it, and pass on. ^15
+
+For they don't sleep, unless they do evil.  Their sleep is taken away, unless they make someone fall. ^16
+
+For they eat the bread of wickedness, and drink the wine of violence. ^17
+
+But the path of the righteous is like the dawning light, that shines more and more until the perfect day. ^18
+
+The way of the wicked is like darkness.  They don't know what they stumble over. ^19
+
+My son, attend to my words.  Turn your ear to my sayings. ^20
+
+Let them not depart from your eyes.  Keep them in the midst of your heart. ^21
+
+For they are life to those who find them, and health to their whole body. ^22
+
+Keep your heart with all diligence, for out of it is the wellspring of life. ^23
+
+Put away from yourself a perverse mouth.  Put corrupt lips far from you. ^24
+
+Let your eyes look straight ahead.  Fix your gaze directly before you. ^25
+
+Make the path of your feet level.  Let all of your ways be established. ^26
+
+Don't turn to the right hand nor to the left.  Remove your foot from evil. ^27
+
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```

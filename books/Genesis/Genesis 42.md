@@ -1,0 +1,142 @@
+---
+type: chapter
+book: Genesis 
+book_id: 1 
+chapter: 42
+verses: 38
+---
+# Genesis 
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
+---
+## Chapter 42
+Now [[people/Jacob|Jacob]] saw that there was grain in Egypt, and Jacob said to his sons, "Why do you look at one another?" ^1
+
+He said, "Behold, I have heard that there is grain in Egypt. Go down there, and buy for us from there, so that we may live, and not die." ^2
+
+[[people/Joseph|Joseph]]'s ten brothers went down to buy grain from Egypt. ^3
+
+But [[people/Jacob|Jacob]] didn't send [[people/Benjamin|Benjamin]], [[people/Joseph|Joseph]]'s brother, with his brothers; for he said, "Lest perhaps harm happen to him." ^4
+
+The sons of [[people/Jacob|Israel]] came to buy among those who came, for the famine was in the land of Canaan. ^5
+
+[[people/Joseph|Joseph]] was the governor over the land.  It was he who sold to all the people of the land.  Joseph's brothers came, and bowed themselves down to him with their faces to the earth. ^6
+
+[[people/Joseph|Joseph]] saw his brothers, and he recognized them, but acted like a stranger to them, and spoke roughly with them. He said to them, "Where did you come from?"  They said, "From the land of Canaan to buy food." ^7
+
+[[people/Joseph|Joseph]] recognized his brothers, but they didn't recognize him. ^8
+
+[[people/Joseph|Joseph]] remembered the dreams which he dreamed about them, and said to them, "You are spies!  You have come to see the nakedness of the land." ^9
+
+They said to him, "No, my lord, but your servants have come to buy food. ^10
+
+We are all one man's sons; we are honest men.  Your servants are not spies." ^11
+
+He said to them, "No, but you have come to see the nakedness of the land." ^12
+
+They said, "We, your servants, are twelve brothers, the sons of one man in the land of Canaan; and behold, the youngest is this day with our father, and one is no more." ^13
+
+[[people/Joseph|Joseph]] said to them, "It is like I told you, saying, 'You are spies.' ^14
+
+By this you shall be tested.  By the life of [[people/Pharaoh_2|Pharaoh]], you shall not go forth from here, unless your youngest brother comes here. ^15
+
+Send one of you, and let him get your brother, and you shall be bound, that your words may be tested, whether there is truth in you, or else by the life of [[people/Pharaoh_2|Pharaoh]] surely you are spies." ^16
+
+He put them all together into custody for three days. ^17
+
+[[people/Joseph|Joseph]] said to them the third day, "Do this, and live, for I fear [[people/YHVH|God]]. ^18
+
+If you are honest men, then let one of your brothers be bound in your prison; but you go, carry grain for the famine of your houses. ^19
+
+Bring your youngest brother to me; so will your words be verified, and you won't die."  They did so. ^20
+
+They said one to another, "We are certainly guilty concerning our brother, in that we saw the distress of his soul, when he begged us, and we wouldn't listen.  Therefore this distress has come upon us." ^21
+
+[[people/Reuben|Reuben]] answered them, saying, "Didn't I tell you, saying, 'Don't sin against the child,' and you wouldn't listen? Therefore also, behold, his blood is required." ^22
+
+They didn't know that [[people/Joseph|Joseph]] understood them; for there was an interpreter between them. ^23
+
+He turned himself away from them, and wept.  Then he returned to them, and spoke to them, and took [[people/Simeon|Simeon]] from among them, and bound him before their eyes. ^24
+
+Then [[people/Joseph|Joseph]] gave a command to fill their bags with grain, and to restore every man's money into his sack, and to give them food for the way.  So it was done to them. ^25
+
+They loaded their donkeys with their grain, and departed from there. ^26
+
+As one of them opened his sack to give his donkey food in the lodging place, he saw his money.  Behold, it was in the mouth of his sack. ^27
+
+He said to his brothers, "My money is restored!  Behold, it is in my sack!"  Their hearts failed them, and they turned trembling one to another, saying, "What is this that [[people/YHVH|God]] has done to us?" ^28
+
+They came to [[people/Jacob|Jacob]] their father, to the land of Canaan, and told him all that had happened to them, saying, ^29
+
+"The man, the lord of the land, spoke roughly with us, and took us for spies of the country. ^30
+
+We said to him, 'We are honest men.  We are no spies. ^31
+
+We are twelve brothers, sons of our father; one is no more, and the youngest is this day with our father in the land of Canaan.' ^32
+
+The man, the lord of the land, said to us, 'By this I will know that you are honest men:  leave one of your brothers with me, and take grain for the famine of your houses, and go your way. ^33
+
+Bring your youngest brother to me.  Then I will know that you are not spies, but that you are honest men. So I will deliver your brother to you, and you shall trade in the land.'" ^34
+
+It happened as they emptied their sacks, that behold, every man's bundle of money was in his sack.  When they and their father saw their bundles of money, they were afraid. ^35
+
+[[people/Jacob|Jacob]], their father, said to them, "You have bereaved me of my children!  [[people/Joseph|Joseph]] is no more, [[people/Simeon|Simeon]] is no more, and you want to take [[people/Benjamin|Benjamin]] away.  All these things are against me." ^36
+
+[[people/Reuben|Reuben]] spoke to his father, saying, "Kill my two sons, if I don't bring him to you.  Entrust him to my care, and I will bring him to you again." ^37
+
+He said, "My son shall not go down with you; for his brother is dead, and he only is left.  If harm happens to him along the way in which you go, then you will bring down my gray hairs with sorrow to Sheol." ^38
+
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```

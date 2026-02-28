@@ -1,0 +1,96 @@
+---
+type: chapter
+book: Joshua 
+book_id: 6 
+chapter: 5
+verses: 15
+---
+# Joshua 
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
+---
+## Chapter 5
+It happened, when all the kings of the Amorites, who were beyond the Jordan westward, and all the kings of the Canaanites, who were by the sea, heard how that Yahweh had dried up the waters of the Jordan from before the children of [[people/Jacob|Israel]], until we had passed over, that their heart melted, neither was there spirit in them any more, because of the children of Israel. ^1
+
+At that time, Yahweh said to [[people/Joshua|Joshua]], "Make flint knives, and circumcise again the children of Israel the second time." ^2
+
+[[people/Joshua|Joshua]] made himself flint knives, and circumcised the children of [[people/Jacob|Israel]] at the hill of the foreskins. ^3
+
+This is the reason [[people/Joshua|Joshua]] circumcised:  all the people who came out of Egypt, who were males, even all the men of war, died in the wilderness by the way, after they came out of Egypt. ^4
+
+For all the people who came out were circumcised; but all the people who were born in the wilderness by the way as they came out of Egypt had not been circumcised. ^5
+
+For the children of [[people/Jacob|Israel]] walked forty years in the wilderness, until all the nation, even the men of war who came out of Egypt, were consumed, because they didn't listen to the voice of Yahweh. Yahweh swore to them that he wouldn't let them see the land which Yahweh swore to their fathers that he would give us, a land flowing with milk and honey. ^6
+
+Their children, whom he raised up in their place, were circumcised by [[people/Joshua|Joshua]]; for they were uncircumcised, because they had not circumcised them on the way. ^7
+
+It happened, when they were done circumcising all the nation, that they stayed in their places in the camp until they were healed. ^8
+
+Yahweh said to [[people/Joshua|Joshua]], "Today I have rolled away the reproach of Egypt from off you."  Therefore the name of that place was called Gilgal,{"Gilgal" sounds like the Hebrew for "roll." } to this day. ^9
+
+The children of [[people/Jacob|Israel]] encamped in Gilgal.  They kept the Passover on the fourteenth day of the month at evening in the plains of Jericho. ^10
+
+They ate unleavened cakes and parched grain of the produce of the land on the next day after the Passover, in the same day. ^11
+
+The manna ceased on the next day, after they had eaten of the produce of the land.  The children of [[people/Jacob|Israel]] didn't have manna any more; but they ate of the fruit of the land of Canaan that year. ^12
+
+It happened, when [[people/Joshua|Joshua]] was by Jericho, that he lifted up his eyes and looked, and behold, a man stood in front of him with his sword drawn in his hand.  Joshua went to him, and said to him, "Are you for us, or for our adversaries?" ^13
+
+He said, "No; but I have come now as commander of Yahweh's army." [[people/Joshua|Joshua]] fell on his face to the earth, and worshipped, and said to him, "What does my lord say to his servant?" ^14
+
+The prince of Yahweh's army said to [[people/Joshua|Joshua]], "Take your shoes off of your feet; for the place on which you stand is holy." Joshua did so. ^15
+
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```

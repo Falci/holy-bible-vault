@@ -1,0 +1,134 @@
+---
+type: chapter
+book: Leviticus 
+book_id: 3 
+chapter: 27
+verses: 34
+---
+# Leviticus 
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
+---
+## Chapter 27
+Yahweh spoke to [[people/Moses|Moses]], saying, ^1
+
+"Speak to the children of [[people/Jacob|Israel]], and say to them, 'When a man makes a vow, the persons shall be for Yahweh by your valuation. ^2
+
+Your valuation shall be of a male from twenty years old even to sixty years old, even your valuation shall be fifty shekels of silver, after the shekel of the sanctuary. ^3
+
+If it is a female, then your valuation shall be thirty shekels. ^4
+
+If the person is from five years old even to twenty years old, then your valuation shall be for a male twenty shekels, and for a female ten shekels. ^5
+
+If the person is from a month old even to five years old, then your valuation shall be for a male five shekels of silver, and for a female your valuation shall be three shekels of silver. ^6
+
+If the person is from sixty years old and upward; if it is a male, then your valuation shall be fifteen shekels, and for a female ten shekels. ^7
+
+But if he is poorer than your valuation, then he shall be set before the priest, and the priest shall value him; according to the ability of him who vowed shall the priest value him. ^8
+
+"'If it is an animal, of which men offer an offering to Yahweh, all that any man gives of such to Yahweh becomes holy. ^9
+
+He shall not alter it, nor change it, a good for a bad, or a bad for a good:  and if he shall at all change animal for animal, then both it and that for which it is changed shall be holy. ^10
+
+If it is any unclean animal, of which they do not offer as an offering to Yahweh, then he shall set the animal before the priest; ^11
+
+and the priest shall value it, whether it is good or bad. As you the priest values it, so shall it be. ^12
+
+But if he will indeed redeem it, then he shall add the fifth part of it to its valuation. ^13
+
+"'When a man dedicates his house to be holy to Yahweh, then the priest shall evaluate it, whether it is good or bad: as the priest shall evaluate it, so shall it stand. ^14
+
+If he who dedicates it will redeem his house, then he shall add the fifth part of the money of your valuation to it, and it shall be his. ^15
+
+"'If a man dedicates to Yahweh part of the field of his possession, then your valuation shall be according to the seed for it: the sowing of a homer of barley shall be valued at fifty shekels of silver. ^16
+
+If he dedicates his field from the Year of Jubilee, according to your valuation it shall stand. ^17
+
+But if he dedicates his field after the Jubilee, then the priest shall reckon to him the money according to the years that remain to the Year of Jubilee; and an abatement shall be made from your valuation. ^18
+
+If he who dedicated the field will indeed redeem it, then he shall add the fifth part of the money of your valuation to it, and it shall remain his. ^19
+
+If he will not redeem the field, or if he has sold the field to another man, it shall not be redeemed any more; ^20
+
+but the field, when it goes out in the Jubilee, shall be holy to Yahweh, as a field devoted; it shall be owned by the priests. ^21
+
+"'If he dedicates to Yahweh a field which he has bought, which is not of the field of his possession, ^22
+
+then the priest shall reckon to him the worth of your valuation up to the Year of Jubilee; and he shall give your valuation on that day, as a holy thing to Yahweh. ^23
+
+In the Year of Jubilee the field shall return to him from whom it was bought, even to him to whom the possession of the land belongs. ^24
+
+All your valuations shall be according to the shekel of the sanctuary:  twenty gerahs to the shekel. ^25
+
+"'Only the firstborn among animals, which is made a firstborn to Yahweh, no man may dedicate it; whether an ox or sheep, it is Yahweh's. ^26
+
+If it is an unclean animal, then he shall buy it back according to your valuation, and shall add to it the fifth part of it: or if it isn't redeemed, then it shall be sold according to your valuation. ^27
+
+"'Notwithstanding, no devoted thing, that a man shall devote to Yahweh of all that he has, whether of man or animal, or of the field of his possession, shall be sold or redeemed: every devoted thing is most holy to Yahweh. ^28
+
+"'No one devoted, who shall be devoted from among men, shall be ransomed; he shall surely be put to death. ^29
+
+"'All the tithe of the land, whether of the seed of the land or of the fruit of the trees, is Yahweh's. It is holy to Yahweh. ^30
+
+If a man redeems anything of his tithe, he shall add a fifth part to it. ^31
+
+All the tithe of the herds or the flocks, whatever passes under the rod, the tenth shall be holy to Yahweh. ^32
+
+He shall not search whether it is good or bad, neither shall he change it:  and if he changes it at all, then both it and that for which it is changed shall be holy. It shall not be redeemed.'" ^33
+
+These are the commandments which Yahweh commanded [[people/Moses|Moses]] for the children of [[people/Jacob|Israel]] on Mount Sinai. ^34
+
+---
+```dataviewjs  
+const page = dv.current();  
+  
+// All canon chapters sorted globally  
+const chapters = dv.pages('"books"')  
+.where(p => p.type === "chapter" && p.book === page.book)  
+.sort(p => [p.chapter]);  
+  
+// Find current index  
+const idx = chapters.findIndex(p => p.file.path === page.file.path);  
+  
+let prev = idx > 0 ? chapters[idx - 1] : null;  
+let next = idx < chapters.length - 1 ? chapters[idx + 1] : null;  
+  
+// Book MOC  
+const book = dv.pages('"books"')  
+.where(p => p.type === "book" && p.name === page.book)  
+.first();  
+  
+let nav = [];  
+  
+if (prev) nav.push(dv.fileLink(prev.file.path, false, "← Previous Chapter"));  
+if (book) nav.push(dv.fileLink(book.file.path, false, page.book));  
+if (next) nav.push(dv.fileLink(next.file.path, false, "Next Chapter →"));  
+  
+dv.paragraph(nav.join(" | "));
+```
