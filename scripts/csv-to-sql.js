@@ -6,7 +6,7 @@ import csv from 'csv-parser';
 // https://github.com/BradyStephenson/bible-data
 // Commit: 1ccf0f57b086887e605c3bb5eb0e30556618d034
 const CSV_DIRECTORY = process.env.CSV_DIRECTORY || '../bible-data';
-const DB_NAME = './data/bible.db';
+const DB_NAME = './bible.db';
 
 if (fs.existsSync(DB_NAME)) {
   fs.unlinkSync(DB_NAME);
