@@ -4,6 +4,6 @@
 |--|--|--|--|--|
 {{#each books}}
   {{#with this}}
-| [[{{name}}]] | [[{{id writer_id}}\|{{writer_name}}]] | {{era written_start}} ~ {{era written_end}} | {{ chapters }} | {{verses}} |
+| [[books/{{name}}/{{name}}\|{{name}}]] | [[{{id writer_id}}\|{{writer_name}}]] | {{era written_start}} ~ {{era written_end}} | {{ chapters }} | {{verses}} |
   {{/with}}
 {{/each}}
